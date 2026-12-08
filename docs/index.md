@@ -43,3 +43,6 @@ To navigate specific technical details of this subsystem within this datasheet, 
 * To review the details of the wiring diagram, you can review it in the ["Schematic"](https://claughl6.github.io/claughl6_EGR304_F26.github.io/04-Schematic/schematic/) section of the datasheet.
 
 * To review the details of the power analysis, you can review it in the ["Power Budget"](https://claughl6.github.io/claughl6_EGR304_F26.github.io/05-Power-Budget/Power-Budget/) section of the datasheet.
+
+### Final Picture
+![Final Pciture ](20261207_234350.png)
